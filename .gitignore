@@ -5,17 +5,18 @@ build/
 out/
 coverage/
 *.tsbuildinfo
-.env
-.env.local
 .env.*.local
 .env.example
 .DS_Store
 Thumbs.db
 *.log
 npm-debug.log*
-.vscode/*
-!.vscode/extensions.json
 .idea/
 /apps/api/prisma/generated/
 /tmp/
 
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
